@@ -84,8 +84,8 @@ fix: 修好了，但不知道为什么
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Smartloe&amp;hide_border=true&amp;locale=zh_Hans&amp;background=0B1A1F&amp;ring=22D3EE&amp;fire=22D3EE&amp;currStreakLabel=22D3EE&amp;currStreakNum=D6F0F5&amp;sideLabels=D6F0F5&amp;sideNums=D6F0F5&amp;dates=64798A">
-    <img height="165" alt="连续贡献天数" src="https://streak-stats.demolab.com/?user=Smartloe&amp;hide_border=true&amp;locale=zh_Hans&amp;background=F0FBFD&amp;ring=1098AD&amp;fire=1098AD&amp;currStreakLabel=1098AD&amp;currStreakNum=2B4048&amp;sideLabels=2B4048&amp;sideNums=2B4048&amp;dates=7D93A0">
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Smartloe&amp;hide_border=true&amp;locale=zh_Hans&amp;background=0B1A1F&amp;ring=22D3EE&amp;fire=22D3EE&amp;currStreakLabel=22D3EE&amp;currStreakNum=D6F0F5&amp;sideLabels=D6F0F5&amp;sideNums=D6F0F5&amp;dates=64798A&amp;date_format=Y.m.d&amp;card_width=540">
+    <img height="165" alt="连续贡献天数" src="https://streak-stats.demolab.com/?user=Smartloe&amp;hide_border=true&amp;locale=zh_Hans&amp;background=F0FBFD&amp;ring=1098AD&amp;fire=1098AD&amp;currStreakLabel=1098AD&amp;currStreakNum=2B4048&amp;sideLabels=2B4048&amp;sideNums=2B4048&amp;dates=7D93A0&amp;date_format=Y.m.d&amp;card_width=540">
   </picture>
 </p>
 
@@ -168,10 +168,10 @@ fix: 修好了，但不知道为什么
 ## 精神状态 · Mental State
 
 ```text
-写新功能         ██████░░░░░░░░░░░░░░  32%
-改 bug           ████████████░░░░░░░░  61%
+写新功能　　　　 ██████░░░░░░░░░░░░░░  32%
+改ｂｕｇ　　　　 ████████████░░░░░░░░  61%
 修自己写的自动化 ████████████████████ 100%
-早睡             █░░░░░░░░░░░░░░░░░░░   3%
+早睡　　　　　　 █░░░░░░░░░░░░░░░░░░░   3%
 
           —— 合计 196%，这就是问题所在
           —— 第三行那一项，其实才是我真正的工作
